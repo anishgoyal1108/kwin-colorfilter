@@ -1,0 +1,10 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = kwin
+
+[Action]
+Description = Rebuilding the colorfilter KWin effect for the new KWin...
+When = PostTransaction
+Exec = /usr/local/bin/kwin-colorfilter-rebuild

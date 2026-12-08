@@ -1,0 +1,5 @@
+<!DOCTYPE RCC><RCC version="1.0">
+<qresource prefix="/effects/colorfilter/">
+  <file>shaders/colorfilter.frag</file>
+</qresource>
+</RCC>

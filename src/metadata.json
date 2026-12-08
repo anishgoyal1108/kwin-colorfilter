@@ -1,0 +1,16 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Anish Goyal"
+            }
+        ],
+        "Category": "Accessibility",
+        "Description": "Toggleable screen color filters (monochrome, colorblind simulation and correction) with smooth fades",
+        "EnabledByDefault": false,
+        "Id": "colorfilter",
+        "License": "GPL-2.0+",
+        "Name": "Color Filter"
+    },
+    "X-KDE-ConfigModule": "kwin_colorfilter_config"
+}

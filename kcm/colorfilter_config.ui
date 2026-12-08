@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ColorFilterEffectConfigForm</class>
+ <widget class="QWidget" name="ColorFilterEffectConfigForm">
+  <layout class="QFormLayout" name="formLayout">
+   <item row="0" column="0">
+    <widget class="QLabel" name="enabledLabel">
+     <property name="text"><string>Filter:</string></property>
+    </widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QCheckBox" name="kcfg_Enabled">
+     <property name="text"><string>Apply color filter now</string></property>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="profileLabel">
+     <property name="text"><string>Profile:</string></property>
+     <property name="buddy"><cstring>kcfg_Profile</cstring></property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QComboBox" name="kcfg_Profile">
+     <item><property name="text"><string>Monochrome</string></property></item>
+     <item><property name="text"><string>Sepia</string></property></item>
+     <item><property name="text"><string>Amber monochrome</string></property></item>
+     <item><property name="text"><string>Deuteranopia (simulated)</string></property></item>
+     <item><property name="text"><string>Protanopia (simulated)</string></property></item>
+     <item><property name="text"><string>Tritanopia (simulated)</string></property></item>
+     <item><property name="text"><string>Deuteranopia correction</string></property></item>
+     <item><property name="text"><string>Protanopia correction</string></property></item>
+     <item><property name="text"><string>Tritanopia correction</string></property></item>
+    </widget>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="strengthLabel">
+     <property name="text"><string>Strength:</string></property>
+     <property name="buddy"><cstring>kcfg_Strength</cstring></property>
+    </widget>
+   </item>
+   <item row="2" column="1">
+    <widget class="QDoubleSpinBox" name="kcfg_Strength">
+     <property name="toolTip"><string>Severity for simulations, intensity for corrections, saturation removed for monochrome</string></property>
+     <property name="decimals"><number>2</number></property>
+     <property name="minimum"><double>0.0</double></property>
+     <property name="maximum"><double>1.0</double></property>
+     <property name="singleStep"><double>0.05</double></property>
+    </widget>
+   </item>
+   <item row="3" column="0">
+    <widget class="QLabel" name="fadeLabel">
+     <property name="text"><string>Fade duration:</string></property>
+     <property name="buddy"><cstring>kcfg_FadeDuration</cstring></property>
+    </widget>
+   </item>
+   <item row="3" column="1">
+    <widget class="QSpinBox" name="kcfg_FadeDuration">
+     <property name="suffix"><string> ms</string></property>
+     <property name="minimum"><number>0</number></property>
+     <property name="maximum"><number>5000</number></property>
+     <property name="singleStep"><number>50</number></property>
+    </widget>
+   </item>
+   <item row="4" column="0">
+    <widget class="QLabel" name="osdLabel">
+     <property name="text"><string>Feedback:</string></property>
+    </widget>
+   </item>
+   <item row="4" column="1">
+    <widget class="QCheckBox" name="kcfg_ShowOsd">
+     <property name="text"><string>Show on-screen message on change</string></property>
+    </widget>
+   </item>
+   <item row="5" column="0" colspan="2">
+    <widget class="QLabel" name="hintLabel">
+     <property name="wordWrap"><bool>true</bool></property>
+     <property name="text"><string>Default shortcuts: Meta+Ctrl+C toggle, Meta+Ctrl+. / , next / previous profile, Meta+Ctrl+= / - strength. Rebind them, or bind a key to a specific profile, under System Settings → Keyboard → Shortcuts → KWin ("Color Filter: …").</string></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

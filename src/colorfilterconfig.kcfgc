@@ -1,0 +1,5 @@
+File=colorfilterconfig.kcfg
+ClassName=ColorFilterConfig
+NameSpace=KWin
+Singleton=true
+Mutators=true

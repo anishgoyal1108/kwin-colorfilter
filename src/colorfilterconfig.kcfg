@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile arg="true"/>
+  <group name="Effect-colorfilter">
+    <entry name="Enabled" type="Bool">
+      <label>Whether the color filter is currently applied</label>
+      <default>false</default>
+    </entry>
+    <entry name="Profile" type="UInt">
+      <label>Active profile (0 Monochrome, 1 Sepia, 2 Amber, 3-5 simulation, 6-8 correction)</label>
+      <default>0</default>
+      <max>8</max>
+    </entry>
+    <entry name="Strength" type="Double">
+      <label>Filter strength / severity, 0.0 to 1.0</label>
+      <default>1.0</default>
+      <min>0.0</min>
+      <max>1.0</max>
+    </entry>
+    <entry name="FadeDuration" type="UInt">
+      <label>Fade duration in milliseconds</label>
+      <default>400</default>
+      <max>5000</max>
+    </entry>
+    <entry name="ShowOsd" type="Bool">
+      <label>Show an on-screen message when the filter changes</label>
+      <default>true</default>
+    </entry>
+  </group>
+</kcfg>
